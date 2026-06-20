@@ -1,0 +1,1526 @@
+[
+    {
+        "name": "Afghanistan",
+        "short_name": "af",
+        "code": "+93"
+    },
+    {
+        "name": "Albania",
+        "short_name": "al",
+        "code": "+355"
+    },
+    {
+        "name": "Algeria",
+        "short_name": "dz",
+        "code": "+213"
+    },
+    {
+        "name": "American Samoa",
+        "short_name": "as",
+        "code": "+1",
+        "additional_codes": [
+            "684"
+        ]
+    },
+    {
+        "name": "Andorra",
+        "short_name": "ad",
+        "code": "+376"
+    },
+    {
+        "name": "Angola",
+        "short_name": "ao",
+        "code": "+244"
+    },
+    {
+        "name": "Anguilla",
+        "short_name": "ai",
+        "code": "+1",
+        "additional_codes": [
+            "264"
+        ]
+    },
+    {
+        "name": "Antigua & Barbuda",
+        "short_name": "ag",
+        "code": "+1",
+        "additional_codes": [
+            "268"
+        ]
+    },
+    {
+        "name": "Argentina",
+        "short_name": "ar",
+        "code": "+54"
+    },
+    {
+        "name": "Armenia",
+        "short_name": "am",
+        "code": "+374"
+    },
+    {
+        "name": "Aruba",
+        "short_name": "aw",
+        "code": "+297"
+    },
+    {
+        "name": "Ascension Island",
+        "short_name": "ac",
+        "code": "+247"
+    },
+    {
+        "name": "Australia",
+        "short_name": "au",
+        "code": "+61"
+    },
+    {
+        "name": "Austria",
+        "short_name": "at",
+        "code": "+43"
+    },
+    {
+        "name": "Azerbaijan",
+        "short_name": "az",
+        "code": "+994"
+    },
+    {
+        "name": "Bahamas",
+        "short_name": "bs",
+        "code": "+1",
+        "additional_codes": [
+            "242"
+        ]
+    },
+    {
+        "name": "Bahrain",
+        "short_name": "bh",
+        "code": "+973"
+    },
+    {
+        "name": "Bangladesh",
+        "short_name": "bd",
+        "code": "+880"
+    },
+    {
+        "name": "Barbados",
+        "short_name": "bb",
+        "code": "+1",
+        "additional_codes": [
+            "246"
+        ]
+    },
+    {
+        "name": "Belarus",
+        "short_name": "by",
+        "code": "+375"
+    },
+    {
+        "name": "Belgium",
+        "short_name": "be",
+        "code": "+32"
+    },
+    {
+        "name": "Belize",
+        "short_name": "bz",
+        "code": "+501"
+    },
+    {
+        "name": "Benin",
+        "short_name": "bj",
+        "code": "+229"
+    },
+    {
+        "name": "Bermuda",
+        "short_name": "bm",
+        "code": "+1",
+        "additional_codes": [
+            "441"
+        ]
+    },
+    {
+        "name": "Bhutan",
+        "short_name": "bt",
+        "code": "+975"
+    },
+    {
+        "name": "Bolivia",
+        "short_name": "bo",
+        "code": "+591"
+    },
+    {
+        "name": "Bosnia & Herzegovina",
+        "short_name": "ba",
+        "code": "+387"
+    },
+    {
+        "name": "Botswana",
+        "short_name": "bw",
+        "code": "+267"
+    },
+    {
+        "name": "Brazil",
+        "short_name": "br",
+        "code": "+55"
+    },
+    {
+        "name": "British Indian Ocean Territory",
+        "short_name": "io",
+        "code": "+246"
+    },
+    {
+        "name": "British Virgin Islands",
+        "short_name": "vg",
+        "code": "+1",
+        "additional_codes": [
+            "284"
+        ]
+    },
+    {
+        "name": "Brunei",
+        "short_name": "bn",
+        "code": "+673"
+    },
+    {
+        "name": "Bulgaria",
+        "short_name": "bg",
+        "code": "+359"
+    },
+    {
+        "name": "Burkina Faso",
+        "short_name": "bf",
+        "code": "+226"
+    },
+    {
+        "name": "Burundi",
+        "short_name": "bi",
+        "code": "+257"
+    },
+    {
+        "name": "Cambodia",
+        "short_name": "kh",
+        "code": "+855"
+    },
+    {
+        "name": "Cameroon",
+        "short_name": "cm",
+        "code": "+237"
+    },
+    {
+        "name": "Canada",
+        "short_name": "ca",
+        "code": "+1",
+        "additional_codes": [
+            "204",
+            "226",
+            "236",
+            "249",
+            "250",
+            "263",
+            "289",
+            "306",
+            "343",
+            "354",
+            "365",
+            "367",
+            "368",
+            "382",
+            "387",
+            "403",
+            "416",
+            "418",
+            "428",
+            "431",
+            "437",
+            "438",
+            "450",
+            "584",
+            "468",
+            "474",
+            "506",
+            "514",
+            "519",
+            "548",
+            "579",
+            "581",
+            "584",
+            "587",
+            "604",
+            "613",
+            "639",
+            "647",
+            "672",
+            "683",
+            "705",
+            "709",
+            "742",
+            "753",
+            "778",
+            "780",
+            "782",
+            "807",
+            "819",
+            "825",
+            "867",
+            "873",
+            "902",
+            "905"
+        ]
+    },
+    {
+        "name": "Cape Verde",
+        "short_name": "cv",
+        "code": "+238"
+    },
+    {
+        "name": "Caribbean Netherlands",
+        "short_name": "bq",
+        "code": "+599",
+        "additional_codes": [
+            "3",
+            "4",
+            "7"
+        ]
+    },
+    {
+        "name": "Cayman Islands",
+        "short_name": "ky",
+        "code": "+1",
+        "additional_codes": [
+            "345"
+        ]
+    },
+    {
+        "name": "Central African Republic",
+        "short_name": "cf",
+        "code": "+236"
+    },
+    {
+        "name": "Chad",
+        "short_name": "td",
+        "code": "+235"
+    },
+    {
+        "name": "Chile",
+        "short_name": "cl",
+        "code": "+56"
+    },
+    {
+        "name": "China",
+        "short_name": "cn",
+        "code": "+86"
+    },
+    {
+        "name": "Christmas Island",
+        "short_name": "cx",
+        "code": "+61",
+        "additional_codes": [
+            "89164"
+        ]
+    },
+    {
+        "name": "Cocos (Keeling) Islands",
+        "short_name": "cc",
+        "code": "+61",
+        "additional_codes": [
+            "89162"
+        ]
+    },
+    {
+        "name": "Colombia",
+        "short_name": "co",
+        "code": "+57"
+    },
+    {
+        "name": "Comoros",
+        "short_name": "km",
+        "code": "+269"
+    },
+    {
+        "name": "Congo - Brazzaville",
+        "short_name": "cg",
+        "code": "+242"
+    },
+    {
+        "name": "Congo - Kinshasa",
+        "short_name": "cd",
+        "code": "+243"
+    },
+    {
+        "name": "Cook Islands",
+        "short_name": "ck",
+        "code": "+682"
+    },
+    {
+        "name": "Costa Rica",
+        "short_name": "cr",
+        "code": "+506"
+    },
+    {
+        "name": "Côte d’Ivoire",
+        "short_name": "ci",
+        "code": "+225"
+    },
+    {
+        "name": "Croatia",
+        "short_name": "hr",
+        "code": "+385"
+    },
+    {
+        "name": "Cuba",
+        "short_name": "cu",
+        "code": "+53"
+    },
+    {
+        "name": "Curaçao",
+        "short_name": "cw",
+        "code": "+599"
+    },
+    {
+        "name": "Cyprus",
+        "short_name": "cy",
+        "code": "+357"
+    },
+    {
+        "name": "Czech Republic",
+        "short_name": "cz",
+        "code": "+420"
+    },
+    {
+        "name": "Denmark",
+        "short_name": "dk",
+        "code": "+45"
+    },
+    {
+        "name": "Djibouti",
+        "short_name": "dj",
+        "code": "+253"
+    },
+    {
+        "name": "Dominica",
+        "short_name": "dm",
+        "code": "+1",
+        "additional_codes": [
+            "767"
+        ]
+    },
+    {
+        "name": "Dominican Republic",
+        "short_name": "do",
+        "code": "+1",
+        "additional_codes": [
+            "809",
+            "829",
+            "849"
+        ]
+    },
+    {
+        "name": "Ecuador",
+        "short_name": "ec",
+        "code": "+593"
+    },
+    {
+        "name": "Egypt",
+        "short_name": "eg",
+        "code": "+20"
+    },
+    {
+        "name": "El Salvador",
+        "short_name": "sv",
+        "code": "+503"
+    },
+    {
+        "name": "Equatorial Guinea",
+        "short_name": "gq",
+        "code": "+240"
+    },
+    {
+        "name": "Eritrea",
+        "short_name": "er",
+        "code": "+291"
+    },
+    {
+        "name": "Estonia",
+        "short_name": "ee",
+        "code": "+372"
+    },
+    {
+        "name": "Eswatini",
+        "short_name": "sz",
+        "code": "+268"
+    },
+    {
+        "name": "Ethiopia",
+        "short_name": "et",
+        "code": "+251"
+    },
+    {
+        "name": "Falkland Islands",
+        "short_name": "fk",
+        "code": "+500"
+    },
+    {
+        "name": "Faroe Islands",
+        "short_name": "fo",
+        "code": "+298"
+    },
+    {
+        "name": "Fiji",
+        "short_name": "fj",
+        "code": "+679"
+    },
+    {
+        "name": "Finland",
+        "short_name": "fi",
+        "code": "+358"
+    },
+    {
+        "name": "France",
+        "short_name": "fr",
+        "code": "+33"
+    },
+    {
+        "name": "French Guiana",
+        "short_name": "gf",
+        "code": "+594"
+    },
+    {
+        "name": "French Polynesia",
+        "short_name": "pf",
+        "code": "+689"
+    },
+    {
+        "name": "Gabon",
+        "short_name": "ga",
+        "code": "+241"
+    },
+    {
+        "name": "Gambia",
+        "short_name": "gm",
+        "code": "+220"
+    },
+    {
+        "name": "Georgia",
+        "short_name": "ge",
+        "code": "+995"
+    },
+    {
+        "name": "Germany",
+        "short_name": "de",
+        "code": "+49"
+    },
+    {
+        "name": "Ghana",
+        "short_name": "gh",
+        "code": "+233"
+    },
+    {
+        "name": "Gibraltar",
+        "short_name": "gi",
+        "code": "+350"
+    },
+    {
+        "name": "Greece",
+        "short_name": "gr",
+        "code": "+30"
+    },
+    {
+        "name": "Greenland",
+        "short_name": "gl",
+        "code": "+299"
+    },
+    {
+        "name": "Grenada",
+        "short_name": "gd",
+        "code": "+1",
+        "additional_codes": [
+            "473"
+        ]
+    },
+    {
+        "name": "Guadeloupe",
+        "short_name": "gp",
+        "code": "+590"
+    },
+    {
+        "name": "Guam",
+        "short_name": "gu",
+        "code": "+1",
+        "additional_codes": [
+            "671"
+        ]
+    },
+    {
+        "name": "Guatemala",
+        "short_name": "gt",
+        "code": "+502"
+    },
+    {
+        "name": "Guernsey",
+        "short_name": "gg",
+        "code": "+44",
+        "additional_codes": [
+            "1481",
+            "7781",
+            "7839",
+            "7911"
+        ]
+    },
+    {
+        "name": "Guinea",
+        "short_name": "gn",
+        "code": "+224"
+    },
+    {
+        "name": "Guinea-Bissau",
+        "short_name": "gw",
+        "code": "+245"
+    },
+    {
+        "name": "Guyana",
+        "short_name": "gy",
+        "code": "+592"
+    },
+    {
+        "name": "Haiti",
+        "short_name": "ht",
+        "code": "+509"
+    },
+    {
+        "name": "Honduras",
+        "short_name": "hn",
+        "code": "+504"
+    },
+    {
+        "name": "Hong Kong",
+        "short_name": "hk",
+        "code": "+852"
+    },
+    {
+        "name": "Hungary",
+        "short_name": "hu",
+        "code": "+36"
+    },
+    {
+        "name": "Iceland",
+        "short_name": "is",
+        "code": "+354"
+    },
+    {
+        "name": "India",
+        "short_name": "in",
+        "code": "+91"
+    },
+    {
+        "name": "Indonesia",
+        "short_name": "id",
+        "code": "+62"
+    },
+    {
+        "name": "Iran",
+        "short_name": "ir",
+        "code": "+98"
+    },
+    {
+        "name": "Iraq",
+        "short_name": "iq",
+        "code": "+964"
+    },
+    {
+        "name": "Ireland",
+        "short_name": "ie",
+        "code": "+353"
+    },
+    {
+        "name": "Isle of Man",
+        "short_name": "im",
+        "code": "+44",
+        "additional_codes": [
+            "1624",
+            "74576",
+            "7524",
+            "7924",
+            "7624"
+        ]
+    },
+    {
+        "name": "Israel",
+        "short_name": "il",
+        "code": "+972"
+    },
+    {
+        "name": "Italy",
+        "short_name": "it",
+        "code": "+39"
+    },
+    {
+        "name": "Jamaica",
+        "short_name": "jm",
+        "code": "+1",
+        "additional_codes": [
+            "876",
+            "658"
+        ]
+    },
+    {
+        "name": "Japan",
+        "short_name": "jp",
+        "code": "+81"
+    },
+    {
+        "name": "Jersey",
+        "short_name": "je",
+        "code": "+44",
+        "additional_codes": [
+            "1534",
+            "7509",
+            "7700",
+            "7797",
+            "7829",
+            "7937"
+        ]
+    },
+    {
+        "name": "Jordan",
+        "short_name": "jo",
+        "code": "+962"
+    },
+    {
+        "name": "Kazakhstan",
+        "short_name": "kz",
+        "code": "+7",
+        "additional_codes": [
+            "33",
+            "7"
+        ]
+    },
+    {
+        "name": "Kenya",
+        "short_name": "ke",
+        "code": "+254"
+    },
+    {
+        "name": "Kiribati",
+        "short_name": "ki",
+        "code": "+686"
+    },
+    {
+        "name": "Kosovo",
+        "short_name": "xk",
+        "code": "+383"
+    },
+    {
+        "name": "Kuwait",
+        "short_name": "kw",
+        "code": "+965"
+    },
+    {
+        "name": "Kyrgyzstan",
+        "short_name": "kg",
+        "code": "+996"
+    },
+    {
+        "name": "Laos",
+        "short_name": "la",
+        "code": "+856"
+    },
+    {
+        "name": "Latvia",
+        "short_name": "lv",
+        "code": "+371"
+    },
+    {
+        "name": "Lebanon",
+        "short_name": "lb",
+        "code": "+961"
+    },
+    {
+        "name": "Lesotho",
+        "short_name": "ls",
+        "code": "+266"
+    },
+    {
+        "name": "Liberia",
+        "short_name": "lr",
+        "code": "+231"
+    },
+    {
+        "name": "Libya",
+        "short_name": "ly",
+        "code": "+218"
+    },
+    {
+        "name": "Liechtenstein",
+        "short_name": "li",
+        "code": "+423"
+    },
+    {
+        "name": "Lithuania",
+        "short_name": "lt",
+        "code": "+370"
+    },
+    {
+        "name": "Luxembourg",
+        "short_name": "lu",
+        "code": "+352"
+    },
+    {
+        "name": "Macau",
+        "short_name": "mo",
+        "code": "+853"
+    },
+    {
+        "name": "Madagascar",
+        "short_name": "mg",
+        "code": "+261"
+    },
+    {
+        "name": "Malawi",
+        "short_name": "mw",
+        "code": "+265"
+    },
+    {
+        "name": "Malaysia",
+        "short_name": "my",
+        "code": "+60"
+    },
+    {
+        "name": "Maldives",
+        "short_name": "mv",
+        "code": "+960"
+    },
+    {
+        "name": "Mali",
+        "short_name": "ml",
+        "code": "+223"
+    },
+    {
+        "name": "Malta",
+        "short_name": "mt",
+        "code": "+356"
+    },
+    {
+        "name": "Marshall Islands",
+        "short_name": "mh",
+        "code": "+692"
+    },
+    {
+        "name": "Martinique",
+        "short_name": "mq",
+        "code": "+596"
+    },
+    {
+        "name": "Mauritania",
+        "short_name": "mr",
+        "code": "+222"
+    },
+    {
+        "name": "Mauritius",
+        "short_name": "mu",
+        "code": "+230"
+    },
+    {
+        "name": "Mayotte",
+        "short_name": "yt",
+        "code": "+262",
+        "additional_codes": [
+            "269",
+            "639"
+        ]
+    },
+    {
+        "name": "Mexico",
+        "short_name": "mx",
+        "code": "+52"
+    },
+    {
+        "name": "Micronesia",
+        "short_name": "fm",
+        "code": "+691"
+    },
+    {
+        "name": "Moldova",
+        "short_name": "md",
+        "code": "+373"
+    },
+    {
+        "name": "Monaco",
+        "short_name": "mc",
+        "code": "+377"
+    },
+    {
+        "name": "Mongolia",
+        "short_name": "mn",
+        "code": "+976"
+    },
+    {
+        "name": "Montenegro",
+        "short_name": "me",
+        "code": "+382"
+    },
+    {
+        "name": "Montserrat",
+        "short_name": "ms",
+        "code": "+1",
+        "additional_codes": [
+            "664"
+        ]
+    },
+    {
+        "name": "Morocco",
+        "short_name": "ma",
+        "code": "+212"
+    },
+    {
+        "name": "Mozambique",
+        "short_name": "mz",
+        "code": "+258"
+    },
+    {
+        "name": "Myanmar (Burma)",
+        "short_name": "mm",
+        "code": "+95"
+    },
+    {
+        "name": "Namibia",
+        "short_name": "na",
+        "code": "+264"
+    },
+    {
+        "name": "Nauru",
+        "short_name": "nr",
+        "code": "+674"
+    },
+    {
+        "name": "Nepal",
+        "short_name": "np",
+        "code": "+977"
+    },
+    {
+        "name": "Netherlands",
+        "short_name": "nl",
+        "code": "+31"
+    },
+    {
+        "name": "New Caledonia",
+        "short_name": "nc",
+        "code": "+687"
+    },
+    {
+        "name": "New Zealand",
+        "short_name": "nz",
+        "code": "+64"
+    },
+    {
+        "name": "Nicaragua",
+        "short_name": "ni",
+        "code": "+505"
+    },
+    {
+        "name": "Niger",
+        "short_name": "ne",
+        "code": "+227"
+    },
+    {
+        "name": "Nigeria",
+        "short_name": "ng",
+        "code": "+234"
+    },
+    {
+        "name": "Niue",
+        "short_name": "nu",
+        "code": "+683"
+    },
+    {
+        "name": "Norfolk Island",
+        "short_name": "nf",
+        "code": "+672"
+    },
+    {
+        "name": "North Korea",
+        "short_name": "kp",
+        "code": "+850"
+    },
+    {
+        "name": "North Macedonia",
+        "short_name": "mk",
+        "code": "+389"
+    },
+    {
+        "name": "Northern Mariana Islands",
+        "short_name": "mp",
+        "code": "+1",
+        "additional_codes": [
+            "670"
+        ]
+    },
+    {
+        "name": "Norway",
+        "short_name": "no",
+        "code": "+47"
+    },
+    {
+        "name": "Oman",
+        "short_name": "om",
+        "code": "+968"
+    },
+    {
+        "name": "Pakistan",
+        "short_name": "pk",
+        "code": "+92"
+    },
+    {
+        "name": "Palau",
+        "short_name": "pw",
+        "code": "+680"
+    },
+    {
+        "name": "Palestine",
+        "short_name": "ps",
+        "code": "+970"
+    },
+    {
+        "name": "Panama",
+        "short_name": "pa",
+        "code": "+507"
+    },
+    {
+        "name": "Papua New Guinea",
+        "short_name": "pg",
+        "code": "+675"
+    },
+    {
+        "name": "Paraguay",
+        "short_name": "py",
+        "code": "+595"
+    },
+    {
+        "name": "Peru",
+        "short_name": "pe",
+        "code": "+51"
+    },
+    {
+        "name": "Philippines",
+        "short_name": "ph",
+        "code": "+63"
+    },
+    {
+        "name": "Poland",
+        "short_name": "pl",
+        "code": "+48"
+    },
+    {
+        "name": "Portugal",
+        "short_name": "pt",
+        "code": "+351"
+    },
+    {
+        "name": "Puerto Rico",
+        "short_name": "pr",
+        "code": "+1",
+        "additional_codes": [
+            "787",
+            "939"
+        ]
+    },
+    {
+        "name": "Qatar",
+        "short_name": "qa",
+        "code": "+974"
+    },
+    {
+        "name": "Réunion",
+        "short_name": "re",
+        "code": "+262"
+    },
+    {
+        "name": "Romania",
+        "short_name": "ro",
+        "code": "+40"
+    },
+    {
+        "name": "Russia",
+        "short_name": "ru",
+        "code": "+7",
+        "additional_codes": [
+            "34",
+            "64",
+            "74",
+            "84",
+            "94",
+            "95",
+            "99",
+            "832",
+            "833",
+            "834",
+            "835",
+            "836",
+            "837",
+            "838",
+            "839",
+            "841",
+            "842",
+            "843",
+            "844",
+            "845",
+            "846",
+            "847",
+            "848",
+            "850",
+            "851",
+            "852",
+            "853",
+            "854",
+            "855",
+            "856",
+            "857",
+            "858",
+            "859",
+            "860",
+            "861",
+            "862",
+            "863",
+            "864",
+            "865",
+            "866",
+            "868",
+            "869",
+            "871",
+            "872",
+            "874",
+            "879",
+            "885",
+            "886",
+            "887",
+            "888",
+            "890",
+            "891",
+            "892",
+            "893",
+            "894",
+            "896",
+            "897",
+            "898",
+            "901",
+            "902",
+            "903",
+            "905",
+            "906",
+            "908",
+            "909",
+            "911",
+            "912",
+            "913",
+            "914",
+            "915",
+            "916",
+            "917",
+            "918",
+            "919",
+            "921",
+            "922",
+            "923",
+            "924",
+            "925",
+            "926",
+            "927",
+            "929",
+            "930",
+            "932",
+            "933",
+            "934",
+            "936",
+            "938",
+            "940",
+            "941",
+            "942",
+            "943",
+            "944",
+            "945",
+            "946",
+            "947",
+            "948",
+            "949",
+            "950",
+            "951",
+            "952",
+            "953",
+            "954",
+            "955",
+            "956",
+            "958",
+            "959",
+            "961",
+            "962",
+            "963",
+            "964",
+            "965",
+            "966",
+            "967",
+            "968",
+            "969",
+            "970",
+            "971",
+            "972",
+            "973",
+            "974",
+            "975",
+            "976",
+            "977",
+            "978",
+            "979",
+            "980",
+            "981",
+            "982",
+            "983",
+            "984",
+            "985",
+            "986",
+            "987",
+            "988",
+            "989",
+            "991",
+            "992",
+            "994",
+            "995",
+            "996",
+            "998",
+            "999"
+        ]
+    },
+    {
+        "name": "Rwanda",
+        "short_name": "rw",
+        "code": "+250"
+    },
+    {
+        "name": "Samoa",
+        "short_name": "ws",
+        "code": "+685"
+    },
+    {
+        "name": "San Marino",
+        "short_name": "sm",
+        "code": "+378"
+    },
+    {
+        "name": "São Tomé & Príncipe",
+        "short_name": "st",
+        "code": "+239"
+    },
+    {
+        "name": "Saudi Arabia",
+        "short_name": "sa",
+        "code": "+966"
+    },
+    {
+        "name": "Senegal",
+        "short_name": "sn",
+        "code": "+221"
+    },
+    {
+        "name": "Serbia",
+        "short_name": "rs",
+        "code": "+381"
+    },
+    {
+        "name": "Seychelles",
+        "short_name": "sc",
+        "code": "+248"
+    },
+    {
+        "name": "Sierra Leone",
+        "short_name": "sl",
+        "code": "+232"
+    },
+    {
+        "name": "Singapore",
+        "short_name": "sg",
+        "code": "+65"
+    },
+    {
+        "name": "Sint Maarten",
+        "short_name": "sx",
+        "code": "+1",
+        "additional_codes": [
+            "721"
+        ]
+    },
+    {
+        "name": "Slovakia",
+        "short_name": "sk",
+        "code": "+421"
+    },
+    {
+        "name": "Slovenia",
+        "short_name": "si",
+        "code": "+386"
+    },
+    {
+        "name": "Solomon Islands",
+        "short_name": "sb",
+        "code": "+677"
+    },
+    {
+        "name": "Somalia",
+        "short_name": "so",
+        "code": "+252"
+    },
+    {
+        "name": "South Africa",
+        "short_name": "za",
+        "code": "+27"
+    },
+    {
+        "name": "South Korea",
+        "short_name": "kr",
+        "code": "+82"
+    },
+    {
+        "name": "South Sudan",
+        "short_name": "ss",
+        "code": "+211"
+    },
+    {
+        "name": "Spain",
+        "short_name": "es",
+        "code": "+34"
+    },
+    {
+        "name": "Sri Lanka",
+        "short_name": "lk",
+        "code": "+94"
+    },
+    {
+        "name": "St. Barthélemy",
+        "short_name": "bl",
+        "code": "+590"
+    },
+    {
+        "name": "St. Helena",
+        "short_name": "sh",
+        "code": "+290"
+    },
+    {
+        "name": "St. Kitts & Nevis",
+        "short_name": "kn",
+        "code": "+1",
+        "additional_codes": [
+            "869"
+        ]
+    },
+    {
+        "name": "St. Lucia",
+        "short_name": "lc",
+        "code": "+1",
+        "additional_codes": [
+            "758"
+        ]
+    },
+    {
+        "name": "St. Martin",
+        "short_name": "mf",
+        "code": "+590"
+    },
+    {
+        "name": "St. Pierre & Miquelon",
+        "short_name": "pm",
+        "code": "+508"
+    },
+    {
+        "name": "St. Vincent & Grenadines",
+        "short_name": "vc",
+        "code": "+1",
+        "additional_codes": [
+            "784"
+        ]
+    },
+    {
+        "name": "Sudan",
+        "short_name": "sd",
+        "code": "+249"
+    },
+    {
+        "name": "Suriname",
+        "short_name": "sr",
+        "code": "+597"
+    },
+    {
+        "name": "Sweden",
+        "short_name": "se",
+        "code": "+46"
+    },
+    {
+        "name": "Switzerland",
+        "short_name": "ch",
+        "code": "+41"
+    },
+    {
+        "name": "Syria",
+        "short_name": "sy",
+        "code": "+963"
+    },
+    {
+        "name": "Taiwan",
+        "short_name": "tw",
+        "code": "+886"
+    },
+    {
+        "name": "Tajikistan",
+        "short_name": "tj",
+        "code": "+992"
+    },
+    {
+        "name": "Tanzania",
+        "short_name": "tz",
+        "code": "+255"
+    },
+    {
+        "name": "Thailand",
+        "short_name": "th",
+        "code": "+66"
+    },
+    {
+        "name": "Timor-Leste",
+        "short_name": "tl",
+        "code": "+670"
+    },
+    {
+        "name": "Togo",
+        "short_name": "tg",
+        "code": "+228"
+    },
+    {
+        "name": "Tokelau",
+        "short_name": "tk",
+        "code": "+690"
+    },
+    {
+        "name": "Tonga",
+        "short_name": "to",
+        "code": "+676"
+    },
+    {
+        "name": "Trinidad & Tobago",
+        "short_name": "tt",
+        "code": "+1",
+        "additional_codes": [
+            "868"
+        ]
+    },
+    {
+        "name": "Tunisia",
+        "short_name": "tn",
+        "code": "+216"
+    },
+    {
+        "name": "Turkey",
+        "short_name": "tr",
+        "code": "+90"
+    },
+    {
+        "name": "Turkmenistan",
+        "short_name": "tm",
+        "code": "+993"
+    },
+    {
+        "name": "Turks & Caicos Islands",
+        "short_name": "tc",
+        "code": "+1",
+        "additional_codes": [
+            "649"
+        ]
+    },
+    {
+        "name": "Tuvalu",
+        "short_name": "tv",
+        "code": "+688"
+    },
+    {
+        "name": "U.S. Virgin Islands",
+        "short_name": "vi",
+        "code": "+1",
+        "additional_codes": [
+            "340"
+        ]
+    },
+    {
+        "name": "Uganda",
+        "short_name": "ug",
+        "code": "+256"
+    },
+    {
+        "name": "Ukraine",
+        "short_name": "ua",
+        "code": "+380"
+    },
+    {
+        "name": "United Arab Emirates",
+        "short_name": "ae",
+        "code": "+971"
+    },
+    {
+        "name": "United Kingdom",
+        "short_name": "gb",
+        "code": "+44"
+    },
+    {
+        "name": "United States",
+        "short_name": "us",
+        "code": "+1"
+    },
+    {
+        "name": "Uruguay",
+        "short_name": "uy",
+        "code": "+598"
+    },
+    {
+        "name": "Uzbekistan",
+        "short_name": "uz",
+        "code": "+998"
+    },
+    {
+        "name": "Vanuatu",
+        "short_name": "vu",
+        "code": "+678"
+    },
+    {
+        "name": "Vatican City",
+        "short_name": "va",
+        "code": "+39"
+    },
+    {
+        "name": "Venezuela",
+        "short_name": "ve",
+        "code": "+58"
+    },
+    {
+        "name": "Vietnam",
+        "short_name": "vn",
+        "code": "+84"
+    },
+    {
+        "name": "Wallis & Futuna",
+        "short_name": "wf",
+        "code": "+681"
+    },
+    {
+        "name": "Western Sahara",
+        "short_name": "eh",
+        "code": "+212"
+    },
+    {
+        "name": "Yemen",
+        "short_name": "ye",
+        "code": "+967"
+    },
+    {
+        "name": "Zambia",
+        "short_name": "zm",
+        "code": "+260"
+    },
+    {
+        "name": "Zimbabwe",
+        "short_name": "zw",
+        "code": "+263"
+    }
+]

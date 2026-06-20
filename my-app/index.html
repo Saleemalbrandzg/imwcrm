@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>IMW CRM Panel</title>
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <!-- <link rel="icon" href="public/assets/logos/Shortcut-Icon.webp" type="image/webp" sizes="150x150">
+  <link rel="icon" class="favicon" type="image/webp" sizes="150x150">
+  <link rel="icon" class="favicon" type="image/x-icon">
+  <link rel="icon" class="favicon" type="image/png" sizes="150x150">
+  <link rel="icon" class="favicon" type="image/jpeg" sizes="150x150"> -->
+  <!-- Icons -->
+  <link rel="icon" href="public/assets/logos/Shortcut-Icon.webp" type="image/webp" sizes="150x150" class="favicon" />
+
+  <!-- Albrandz Icons -->
+  <link rel="stylesheet" href="public/assets/font/albrandz-font/albrandz.css" />
+  <link rel="stylesheet" type="text/css" href="public/assets/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/bootstrap.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/bootstrap.rtl.only.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/bootstrap-float-label.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/perfect-scrollbar.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/glide.core.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/nouislider.min.css" />
+  <link rel="stylesheet" href="public/assets/css/vendor/component-custom-switch.min.css" />
+  <link rel="stylesheet" href="public/assets/css/main.css" />
+
+  <link rel="stylesheet" href="public/assets/css/main.css" />
+</head>
+
+<body id="app-container" class="menu-default show-spinner">
+  <script type="module" src="/src/main.jsx"></script>
+
+  <script src="public/assets/js/vendor/jquery-3.3.1.min.js" type="module"></script>
+  <script src="public/assets/js/vendor/bootstrap.bundle.min.js" type="module"></script>
+  <script src="public/assets/js/vendor/perfect-scrollbar.min.js"></script>
+  <script src="public/assets/js/vendor/nouislider.min.js" type="module"></script>
+  <script src="public/assets/js/vendor/Sortable.js"></script>
+  <script src="public/assets/js/vendor/mousetrap.min.js"></script>
+  <script src="public/assets/js/vendor/glide.min.js"></script>
+  <script src="public/assets/js/albrandz.script.js" type="module"></script>
+  <script src="public/assets/js/scripts.js" type="module"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      async function fetchData() {
+        try {
+          const response = await fetch("https://api.imwcrm.in/logo");
+          if (!response.ok) throw new Error("Failed to fetch data");
+          const data = await response.json();
+          const firstLogo = data[0];
+          const faviconLinks = document.getElementsByClassName("favicon");
+
+          for (let i = 0; i < faviconLinks.length; i++) {
+            faviconLinks[i].href = firstLogo.titlelogo;
+          }
+        } catch (error) {
+          console.error("Error fetching data:", error);
+        }
+      }
+      fetchData();
+    });
+  </script>
+</body>
+
+</html>
